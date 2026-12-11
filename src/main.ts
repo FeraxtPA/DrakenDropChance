@@ -5,7 +5,7 @@ import { setupCursorSettings } from "./cursor-settings.ts"
 import { chests, defaultChest, type Reward } from "./loot-tables.ts"
 import { setupProbabilityCalculator } from "./probability-calculator.ts"
 import { renderIcon } from "./render-icon.ts"
-import { createChestRoller, getRewardProbabilities } from "./simulator.ts"
+import { createChestRoller, createSeededRandom, getRewardProbabilities } from "./simulator.ts"
 
 setupCursorSettings()
 
@@ -15,10 +15,15 @@ const openingQuantity = document.querySelector<HTMLButtonElement>("#opening-quan
 const customQuantity = document.getElementById("custom-quantity")
 const customOpeningControl = document.querySelector<HTMLFieldSetElement>("#custom-opening-control")
 const customOpeningCount = document.querySelector<HTMLInputElement>("#custom-opening-count")
+const seedForm = document.getElementById("seed-form")
+const seedControls = document.querySelector<HTMLFieldSetElement>("#seed-controls")
+const seedInput = document.querySelector<HTMLInputElement>("#simulation-seed")
+const newSeedButton = document.getElementById("new-seed")
 const chestName = document.getElementById("chest-name")
 const chestDetail = document.getElementById("chest-detail")
 const chestIcon = document.getElementById("chest-icon")
 const openedCount = document.getElementById("opened-count")
+const resetOpeningsButton = document.querySelector<HTMLButtonElement>("#reset-openings")
 const latestRewards = document.getElementById("latest-rewards")
 const latestPlaceholder = document.getElementById("latest-rewards-placeholder")
 const latestMessage = document.getElementById("latest-rewards-message")
@@ -27,6 +32,7 @@ const summaryEmpty = document.getElementById("summary-empty")
 const rewardList = document.getElementById("reward-list")
 
 if (!openChestButton || !openingForm || !openingQuantity || !customQuantity || !customOpeningControl || !customOpeningCount
+    || !seedForm || !seedControls || !seedInput || !newSeedButton || !resetOpeningsButton
     || !chestName || !chestDetail || !chestIcon || !openedCount
     || !latestRewards || !latestPlaceholder || !latestMessage
     || !sortRewardsButton || !summaryEmpty || !rewardList) {
@@ -42,6 +48,10 @@ let activeBatch: AbortController | null = null
 const rollsPerChunk = 10_000
 const rewardCounts = new Map<Reward, number>()
 const dropCountFormat = new Intl.NumberFormat("en", { maximumFractionDigits: 4 })
+const generateSeed = () => crypto.getRandomValues(new Uint32Array(1))[0]
+let seed = generateSeed()
+let random = createSeededRandom(seed)
+seedInput.value = String(seed)
 
 const renderChest = () => {
   chestName.textContent = selectedChest.name
@@ -116,12 +126,43 @@ const renderRewardList = () => {
 
 const renderOpeningResults = (rewards: Reward[]) => {
   openedCount.textContent = String(openedCounter)
-  latestMessage.textContent = "No rewards in this opening"
+  latestMessage.textContent = openedCounter === 0 ? "No reward yet" : "No rewards in this opening"
   latestPlaceholder.hidden = rewards.length > 0
   latestRewards.replaceChildren(...rewards.map(createRewardRow))
   latestRewards.hidden = rewards.length === 0
+  resetOpeningsButton.disabled = activeBatch !== null || openedCounter === 0
   renderRewardList()
 }
+
+const resetSimulation = () => {
+  random = createSeededRandom(seed)
+  seedInput.value = String(seed)
+  openedCounter = 0
+  rewardCounts.clear()
+  renderOpeningResults([])
+  openChestButton.setCustomValidity("")
+  customOpeningCount.setCustomValidity("")
+}
+
+resetOpeningsButton.addEventListener("click", () => {
+  if (activeBatch || openedCounter === 0) return
+  resetSimulation()
+  openChestButton.focus({ preventScroll: true })
+})
+
+seedForm.addEventListener("submit", (event) => {
+  event.preventDefault()
+  if (activeBatch || !seedInput.reportValidity()) return
+  seed = seedInput.valueAsNumber
+  resetSimulation()
+})
+
+newSeedButton.addEventListener("click", () => {
+  if (activeBatch) return
+  const nextSeed = generateSeed()
+  seed = nextSeed === seed ? (nextSeed + 1) >>> 0 : nextSeed
+  resetSimulation()
+})
 
 const quantityDropdown = setupChoiceDropdown(openingQuantity, [
   { value: "1", label: "×1" },
@@ -175,7 +216,7 @@ openingForm.addEventListener("submit", async (event) => {
     return
   }
 
-  const rollChest = createChestRoller(selectedChest)
+  const rollChest = createChestRoller(selectedChest, random)
   const batch = new AbortController()
   const isLongBatch = count > rollsPerChunk
   if (isLongBatch) {
@@ -184,6 +225,8 @@ openingForm.addEventListener("submit", async (event) => {
     openChestButton.focus()
     quantityDropdown.setDisabled(true)
     customOpeningControl.disabled = true
+    seedControls.disabled = true
+    resetOpeningsButton.disabled = true
     chestCatalog.setSelectionDisabled(true)
   }
 
@@ -210,6 +253,8 @@ openingForm.addEventListener("submit", async (event) => {
       quantityDropdown.setDisabled(false)
       chestCatalog.setSelectionDisabled(false)
       customOpeningControl.disabled = !usesCustomCount
+      seedControls.disabled = false
+      resetOpeningsButton.disabled = openedCounter === 0
     }
     if (latestDrops) renderOpeningResults(latestDrops)
   }
@@ -230,15 +275,6 @@ const chestCatalog = setupChestCatalog(chests, selectedChest, (chosenChest) => {
   rewardProbabilities = getRewardProbabilities(chosenChest)
   renderChest()
 
-  openedCounter = 0
-  rewardCounts.clear()
-  openedCount.textContent = "0"
-  latestMessage.textContent = "No reward yet"
-  latestPlaceholder.hidden = false
-  latestRewards.replaceChildren()
-  latestRewards.hidden = true
-  renderRewardList()
-  openChestButton.setCustomValidity("")
-  customOpeningCount.setCustomValidity("")
+  resetSimulation()
   return true
 })

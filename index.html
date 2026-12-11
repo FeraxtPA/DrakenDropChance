@@ -98,12 +98,25 @@
               </fieldset>
             </div>
           </form>
+          <form class="seed-form" id="seed-form">
+            <fieldset class="seed-controls" id="seed-controls" aria-label="Simulation seed">
+              <label for="simulation-seed">Seed</label>
+              <div class="number-control">
+                <input id="simulation-seed" type="number" min="0" max="4294967295" step="1" inputmode="numeric" required />
+              </div>
+              <button class="secondary-button" type="submit" title="Start a new run with this seed">Apply seed</button>
+              <button class="secondary-button" id="new-seed" type="button" title="Start a new run with a random seed">New seed</button>
+            </fieldset>
+          </form>
         </section>
 
         <section class="rewards-panel" aria-labelledby="reward-heading">
           <div class="rewards-header">
             <h2 id="reward-heading">Latest opening</h2>
-            <p class="opening-count"><span id="opened-count">0</span> opened</p>
+            <div class="opening-status">
+              <p class="opening-count"><span id="opened-count">0</span> opened</p>
+              <button class="secondary-button" id="reset-openings" type="button" aria-label="Reset opened bags" disabled>Reset</button>
+            </div>
           </div>
           <div aria-live="polite">
             <div class="reward-display" id="latest-rewards-placeholder">
@@ -118,7 +131,7 @@
       <section class="reward-summary" aria-labelledby="summary-heading">
         <div class="summary-header">
           <h2 id="summary-heading">Drop summary</h2>
-          <button class="sort-button" id="sort-rewards" type="button" aria-controls="reward-list">
+          <button class="secondary-button" id="sort-rewards" type="button" aria-controls="reward-list">
             Most to least
           </button>
         </div>

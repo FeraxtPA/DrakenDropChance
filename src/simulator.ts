@@ -32,7 +32,26 @@ export function getRewardProbabilities(chest: Chest): { reward: Reward; probabil
   return prepareRolls(chest).flat()
 }
 
-export function createChestRoller(chest: Chest): () => Reward[] {
+export function createSeededRandom(seed: number): () => number {
+  if (!Number.isInteger(seed) || seed < 0 || seed > 0xffffffff) {
+    throw new RangeError("Expected an unsigned 32-bit seed")
+  }
+
+  // PCG-XSH-RR with 64-bit state and a fixed stream. https://www.pcg-random.org/using-pcg-c-basic.html
+  const increment = 109n
+  const advance = (state: bigint) => BigInt.asUintN(64, state * 6364136223846793005n + increment)
+  let state = advance(increment + BigInt(seed))
+
+  return () => {
+    const bits = Number(BigInt.asUintN(32, ((state >> 18n) ^ state) >> 27n))
+    const rotation = Number(state >> 59n)
+    state = advance(state)
+    const output = (bits >>> rotation) | (bits << ((-rotation) & 31))
+    return (output >>> 0) / 0x100000000
+  }
+}
+
+export function createChestRoller(chest: Chest, random = Math.random): () => Reward[] {
   const groups = prepareRolls(chest)
   return () => {
     const dropped: Reward[] = []
@@ -42,7 +61,7 @@ export function createChestRoller(chest: Chest): () => Reward[] {
         continue
       }
 
-      const roll = Math.random()
+      const roll = random()
       const result = group.find(({ threshold }) => roll < threshold)
       if (result) dropped.push(result.reward)
     }
