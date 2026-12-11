@@ -1,0 +1,3873 @@
+[
+  {
+    "id": "2024-lucky-bag",
+    "name": "2024 Lucky Bag",
+    "icon": "2024-lucky-bag.png",
+    "groups": [
+      [
+        {
+          "name": "1× Glitter Clover",
+          "chance": 0.1,
+          "icons": [
+            "glitter-clover.png"
+          ]
+        },
+        {
+          "name": "1× Daran the Spoiler's Painting Brush",
+          "chance": 0.2,
+          "icons": [
+            "daran-the-spoilers-painting-brush.png"
+          ]
+        },
+        {
+          "name": "1× Jewel of Ander Power",
+          "chance": 0.2,
+          "icons": [
+            "jewel-of-ander-power.png"
+          ]
+        },
+        {
+          "name": "1× Jewel of Gem Fortune",
+          "chance": 0.15,
+          "icons": [
+            "jewel-of-gem-fortune.png"
+          ]
+        },
+        {
+          "name": "1× Jewel of the Ingredient Hunter",
+          "chance": 0.15,
+          "icons": [
+            "jewel-of-the-ingredient-hunter.png"
+          ]
+        },
+        {
+          "name": "6-month Premium Membership",
+          "chance": 0.2,
+          "icons": [
+            "6-month-premium-membership.png"
+          ]
+        },
+        {
+          "name": "1× Jewel Chest",
+          "chance": 1.5,
+          "icons": [
+            "jewel-chest.png"
+          ]
+        },
+        {
+          "name": "5000× Andermant",
+          "chance": 1,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "100/50/40/20× Community coin",
+          "chance": 66.5,
+          "icons": [
+            "community-coin.png"
+          ]
+        },
+        {
+          "name": "2× Marks of Mortis",
+          "chance": 10,
+          "icons": [
+            "mark-of-mortis.png"
+          ]
+        },
+        {
+          "name": "2× Steam Cores",
+          "chance": 10,
+          "icons": [
+            "steam-core.png"
+          ]
+        },
+        {
+          "name": "40× Fragments of Infernal Passage",
+          "chance": 10,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "item-lootbox-lucky-bag-2025",
+    "name": "2025 Lucky Bag",
+    "icon": "2025-lucky-bag.png",
+    "groups": [
+      [
+        {
+          "name": "50000/10000/3000 Andermant",
+          "chance": 10,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "1 month/3 days Premium Membership",
+          "chance": 10,
+          "icons": [
+            "month-3-days-premium-membership.png"
+          ]
+        },
+        {
+          "name": "1× Summer Solstice Flame Essence",
+          "chance": 0.5,
+          "icons": [
+            "summer-solstice-flame-essence.png"
+          ]
+        },
+        {
+          "name": "50/100/200 Season Coin",
+          "chance": 10,
+          "icons": [
+            "season-coin.png"
+          ]
+        },
+        {
+          "name": "3× Marks of Mortis",
+          "chance": 4.5,
+          "icons": [
+            "mark-of-mortis.png"
+          ]
+        },
+        {
+          "name": "3× Steam Cores",
+          "chance": 5,
+          "icons": [
+            "steam-core.png"
+          ]
+        },
+        {
+          "name": "999/1999× Oddcandy Ammo",
+          "chance": 25,
+          "icons": [
+            "oddcandy-ammo.png"
+          ]
+        },
+        {
+          "name": "30× Fragments of Infernal Passage",
+          "chance": 15,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        },
+        {
+          "name": "3/5 Challenge Pass",
+          "chance": 15,
+          "icons": [
+            "challenge-pass.png"
+          ]
+        },
+        {
+          "name": "1× Dragon Blood Essence",
+          "chance": 5,
+          "icons": [
+            "dragon-blood-essence.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "item-lootbox-lucky-bag-2026",
+    "name": "2026 Lucky Bag",
+    "icon": "2026-lucky-bag.png",
+    "groups": [
+      [
+        {
+          "name": "1× Lucky Cat Selection Chest",
+          "chance": 1,
+          "icons": [
+            "lucky-cat-selection-chest.png"
+          ]
+        },
+        {
+          "name": "50000× Andermants",
+          "chance": 1,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "20000× Andermants",
+          "chance": 5,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "10000× Andermants",
+          "chance": 14,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "5000× Blazing Essence of Vigor",
+          "chance": 15,
+          "icons": [
+            "blazing-essence-of-vigor.png"
+          ]
+        },
+        {
+          "name": "2× Exquisite Imperial Gem bag",
+          "chance": 1,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        },
+        {
+          "name": "1× Blessing of Might",
+          "chance": 6,
+          "icons": [
+            "blessing-of-might.png"
+          ]
+        },
+        {
+          "name": "1× Blessing of Speed",
+          "chance": 6,
+          "icons": [
+            "blessing-of-speed.png"
+          ]
+        },
+        {
+          "name": "1× Armor Protection",
+          "chance": 6,
+          "icons": [
+            "armor-protection.png"
+          ]
+        },
+        {
+          "name": "100× Community Coins",
+          "chance": 10,
+          "icons": [
+            "community-coin.png"
+          ]
+        },
+        {
+          "name": "50× Fragments of Infernal passage",
+          "chance": 20,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        },
+        {
+          "name": "50× Multitool",
+          "chance": 15,
+          "icons": [
+            "multitool.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ancestors-molten-chest",
+    "name": "Ancestor's Molten Chest",
+    "icon": "ancestors-molten-chest.png",
+    "groups": [
+      [
+        {
+          "name": "50× Perforated Dragon Bone",
+          "chance": 25,
+          "icons": [
+            "perforated-dragon-bone.png"
+          ]
+        },
+        {
+          "name": "1× Five-Hole Bone Flute",
+          "chance": 25,
+          "icons": [
+            "five-hole-bone-flute.png"
+          ]
+        },
+        {
+          "name": "1× Three-Hole Bone Flute",
+          "chance": 25,
+          "icons": [
+            "three-hole-bone-flute.png"
+          ]
+        },
+        {
+          "name": "10× Perforated Dragon Bone",
+          "chance": 25,
+          "icons": [
+            "perforated-dragon-bone.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "499× Essence of Vigor (epic)",
+          "chance": 25,
+          "icons": [
+            "essence-of-vigor-epic.png"
+          ]
+        },
+        {
+          "name": "5× Kitchen Key",
+          "chance": 25,
+          "icons": [
+            "kitchen-key.png"
+          ]
+        },
+        {
+          "name": "2× Multitool",
+          "chance": 25,
+          "icons": [
+            "multitool.png"
+          ]
+        },
+        {
+          "name": "3× Amphora Key",
+          "chance": 25,
+          "icons": [
+            "amphora-key.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "20× Realm Fragment",
+          "chance": 10,
+          "icons": [
+            "realm-fragment.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "30× Mighty Spirit Guard",
+          "chance": 10,
+          "icons": [
+            "mighty-spirit-guard.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "5× Dragon Bones",
+          "chance": 2,
+          "icons": [
+            "dragon-bones.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Dragon Blood Box",
+          "chance": 1,
+          "icons": [
+            "dragon-blood-box.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "10× Season Coin",
+          "chance": 10,
+          "icons": [
+            "season-coin.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Golden Goose",
+          "chance": 1,
+          "icons": [
+            "golden-goose.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Jewel Chest",
+          "chance": 1,
+          "icons": [
+            "jewel-chest.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Molten Fire Guard",
+          "chance": 1,
+          "icons": [
+            "molten-fire-guard-pet.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ancestors-treasure-map",
+    "name": "Ancestor's Treasure Map",
+    "icon": "ancestors-treasure-map.png",
+    "note": "Tooltip grouping is unclear. This simulation rolls each listed chance separately.",
+    "groups": [
+      [
+        {
+          "name": "1× Perforated Dragon Scale",
+          "chance": 100,
+          "icons": [
+            "perforated-dragon-scale.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Perforated Dragon Bone",
+          "chance": 80,
+          "icons": [
+            "perforated-dragon-bone.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Perforated Dragon Tooth",
+          "chance": 5,
+          "icons": [
+            "perforated-dragon-tooth.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Motley Glass Plate",
+          "chance": 10,
+          "icons": [
+            "motley-glass-plate.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Motley Glass Bowl",
+          "chance": 2,
+          "icons": [
+            "motley-glass-bowl.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Motley Glass Cup",
+          "chance": 0.1,
+          "icons": [
+            "motley-glass-cup.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Three-Hole Bone Flute",
+          "chance": 25,
+          "icons": [
+            "three-hole-bone-flute.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Five-Hole Bone Flute",
+          "chance": 5,
+          "icons": [
+            "five-hole-bone-flute.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Seven-Hole Bone Flute",
+          "chance": 1,
+          "icons": [
+            "seven-hole-bone-flute.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Arcane Dragon Essence",
+          "chance": 2,
+          "icons": [
+            "arcane-dragon-essence.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Lydia's Grace",
+          "chance": 10,
+          "icons": [
+            "lydias-grace.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Harvest Horn",
+          "chance": 0.5,
+          "icons": [
+            "harvest-horn-a-horn-of-harvest-lv20.png",
+            "harvest-horn-b-horn-of-harvest-lv40.png",
+            "harvest-horn-c-horn-of-harvest-lv60.png",
+            "harvest-horn-d-horn-of-harvest-lv80.png",
+            "harvest-horn-e-horn-of-harvest-lv100.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Golden Goose",
+          "chance": 2,
+          "icons": [
+            "golden-goose.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Filthy Oil Lamp",
+          "chance": 0.2,
+          "icons": [
+            "filthy-oil-lamp.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Dragon Egg Fossil",
+          "chance": 0.1,
+          "icons": [
+            "dragon-egg-fossil.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Dragon Blood Box",
+          "chance": 5,
+          "icons": [
+            "dragon-blood-box.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Dragon Crystal Box",
+          "chance": 1,
+          "icons": [
+            "dragon-crystal-box.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1000× Andermant",
+          "chance": 50,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "2000× Andermant",
+          "chance": 100,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "4000× Andermant",
+          "chance": 5,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "6000× Andermant",
+          "chance": 3,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "8000× Andermant",
+          "chance": 1,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "10000× Andermant",
+          "chance": 0.6,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "anniversary-pet-chest",
+    "name": "Anniversary Pet Chest",
+    "icon": "anniversary-pet-chest.png",
+    "note": "Tooltip grouping is unclear. This simulation allows one listed bonus or no bonus.",
+    "groups": [
+      [
+        {
+          "name": "1× Sepp Huber",
+          "chance": 100,
+          "icons": [
+            "sepp-huber.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Charged Mark of Bravery",
+          "chance": 20,
+          "icons": [
+            "charged-mark-of-bravery.png"
+          ]
+        },
+        {
+          "name": "1× Anniversary Arena Chip (Crystal of Forever)",
+          "chance": 5,
+          "icons": [
+            "anniversary-arena-chip-crystal-of-forever.png"
+          ]
+        },
+        {
+          "name": "10× Anniversary Arena Chip Chest",
+          "chance": 5,
+          "icons": [
+            "anniversary-arena-chip-chest.png"
+          ]
+        },
+        {
+          "name": "20× Phestos'Piñata Truncheon",
+          "chance": 20,
+          "icons": [
+            "phestos-pi-ata-truncheon.png"
+          ]
+        },
+        {
+          "name": "1000× Crystal of Truth",
+          "chance": 30,
+          "icons": [
+            "crystal-of-truth.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "charged-mark-of-bravery-package",
+    "name": "Charged Mark of Bravery Package",
+    "icon": "charged-mark-of-bravery-package.png",
+    "groups": [
+      [
+        {
+          "name": "1× Charged Mark of Bravery",
+          "chance": 70,
+          "icons": [
+            "charged-mark-of-bravery.png"
+          ]
+        },
+        {
+          "name": "2× Charged Mark of Bravery",
+          "chance": 20,
+          "icons": [
+            "charged-mark-of-bravery.png"
+          ]
+        },
+        {
+          "name": "5× Charged Mark of Bravery",
+          "chance": 10,
+          "icons": [
+            "charged-mark-of-bravery.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "lootbox-sca-dun-01-walrus",
+    "name": "Chest of the Armored Walrus",
+    "icon": "chest-of-the-armored-walrus.png",
+    "groups": [
+      [
+        {
+          "name": "Armored Black Walrus (Epicmount)",
+          "chance": 20,
+          "icons": [
+            "armored-black-walrus.png"
+          ]
+        },
+        {
+          "name": "Armored Brown Walrus (Epicmount)",
+          "chance": 40,
+          "icons": [
+            "armored-brown-walrus.png"
+          ]
+        },
+        {
+          "name": "Armored Beige Walrus (Epicmount)",
+          "chance": 40,
+          "icons": [
+            "armored-beige-walrus.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Mighty Rune of Vigor",
+          "chance": 100,
+          "icons": [
+            "rune-of-vigor.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "event-valentines-chocolate",
+    "name": "Chocolate",
+    "icon": "chocolate.png",
+    "groups": [
+      [
+        {
+          "name": "1× Love Bomb",
+          "chance": 1,
+          "icons": [
+            "love-bomb.png"
+          ]
+        },
+        {
+          "name": "1× Heartbeat",
+          "chance": 1,
+          "icons": [
+            "heartbeat.png"
+          ]
+        },
+        {
+          "name": "200× Essence of Vigor (Legendary)",
+          "chance": 30,
+          "icons": [
+            "essence-of-vigor-epic.png"
+          ]
+        },
+        {
+          "name": "10× Draken",
+          "chance": 23,
+          "icons": [
+            "draken.png"
+          ]
+        },
+        {
+          "name": "2× Kitchen Key",
+          "chance": 20,
+          "icons": [
+            "kitchen-key.png"
+          ]
+        },
+        {
+          "name": "1× Polished Gem Bag",
+          "chance": 10,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        },
+        {
+          "name": "1× Radiant Gem Bag",
+          "chance": 5,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        },
+        {
+          "name": "10× Lockpick",
+          "chance": 10,
+          "icons": [
+            "lockpick.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "darkdwarf-lightningset-cloak-chest",
+    "name": "Cloak Fortune Chest",
+    "icon": "cloak-fortune-chest.png",
+    "groups": [
+      [
+        {
+          "name": "1× Faraday's Cloak",
+          "chance": 0.5,
+          "icons": [
+            "faradays-cloak-a-set-blackdwarf2026-backitem.png",
+            "faradays-cloak-b-set-blackdwarf2026-backitem-dwarf.png"
+          ]
+        },
+        {
+          "name": "8000× Andermant",
+          "chance": 5.5,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "25× Levin's Crystal",
+          "chance": 10,
+          "icons": [
+            "levins-crystal.png"
+          ]
+        },
+        {
+          "name": "200× Pure Viscanium",
+          "chance": 14,
+          "icons": [
+            "pure-viscanium.png"
+          ]
+        },
+        {
+          "name": "200× Viscanium Drops",
+          "chance": 14,
+          "icons": [
+            "viscanium-drops.png"
+          ]
+        },
+        {
+          "name": "200× Viscanium Ore",
+          "chance": 14,
+          "icons": [
+            "viscanium-ore.png"
+          ]
+        },
+        {
+          "name": "30× Crystal Miner's Pickaxe",
+          "chance": 8,
+          "icons": [
+            "crystal-miners-pickaxe.png"
+          ]
+        },
+        {
+          "name": "15× Crystal Miner's Pickaxe",
+          "chance": 6,
+          "icons": [
+            "crystal-miners-pickaxe.png"
+          ]
+        },
+        {
+          "name": "20× Crystal Miner's Pickaxe",
+          "chance": 4,
+          "icons": [
+            "crystal-miners-pickaxe.png"
+          ]
+        },
+        {
+          "name": "10× Amphore Key",
+          "chance": 10,
+          "icons": [
+            "amphora-key.png"
+          ]
+        },
+        {
+          "name": "15× Amphore Key",
+          "chance": 5,
+          "icons": [
+            "amphora-key.png"
+          ]
+        },
+        {
+          "name": "20× Amphore Key",
+          "chance": 9,
+          "icons": [
+            "amphora-key.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "daily-infested-sewers-package",
+    "name": "Daily Infested Sewers Package",
+    "icon": "daily-infested-sewers-package.png",
+    "groups": [
+      [
+        {
+          "name": "3× Plagueborn Regalia Selection Package",
+          "chance": 15,
+          "icons": [
+            "plagueborn-regalia-selection-package.png"
+          ]
+        },
+        {
+          "name": "30× Miasma Gem",
+          "chance": 30,
+          "icons": [
+            "miasma-gem.png"
+          ]
+        },
+        {
+          "name": "5× Waste Box Key",
+          "chance": 30,
+          "icons": [
+            "waste-box-key.png"
+          ]
+        },
+        {
+          "name": "60× Fragment of Waste Box Key",
+          "chance": 25,
+          "icons": [
+            "fragment-of-waste-box-key.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "pve-daily-pack",
+    "name": "Daily Surprise Pack",
+    "icon": "daily-surprise-pack.png",
+    "note": "Tooltip grouping is unclear. This simulation allows one listed bonus or no bonus.",
+    "groups": [
+      [
+        {
+          "name": "100× Fragment of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Champion's Potion (Mighty)",
+          "chance": 5,
+          "icons": [
+            "champions-potion-mighty.png"
+          ]
+        },
+        {
+          "name": "1× Champion's Potion (Powerful)",
+          "chance": 15,
+          "icons": [
+            "champions-potion-powerful.png"
+          ]
+        },
+        {
+          "name": "1× Champion's Potion (Regular)",
+          "chance": 30,
+          "icons": [
+            "champions-potion-regular.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "daily-surprise-spring-package",
+    "name": "Daily Surprise Spring Package",
+    "icon": "daily-surprise-spring-package.png",
+    "groups": [
+      [
+        {
+          "name": "1× Holy Core Selection Package",
+          "chance": 3,
+          "icons": [
+            "holy-core-selection-package.png"
+          ]
+        },
+        {
+          "name": "5× Heart of Sanctity",
+          "chance": 17,
+          "icons": [
+            "heart-of-sanctity.png"
+          ]
+        },
+        {
+          "name": "5× Spring Dust",
+          "chance": 30,
+          "icons": [
+            "spring-dust.png"
+          ]
+        },
+        {
+          "name": "10× Spring Dawn Dust",
+          "chance": 20,
+          "icons": [
+            "spring-dawn-dust.png"
+          ]
+        },
+        {
+          "name": "3× Sacred Expedition's Echo Shards",
+          "chance": 30,
+          "icons": [
+            "sacred-expeditions-echo-shards.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "daily-spring-pack-box",
+    "name": "Daily Value Spring Pack",
+    "icon": "daily-value-spring-pack.png",
+    "groups": [
+      [
+        {
+          "name": "5× Heart of Sanctity",
+          "chance": 100,
+          "icons": [
+            "heart-of-sanctity.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Holy Core Selection Package",
+          "chance": 30,
+          "icons": [
+            "holy-core-selection-package.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "deadly-vorteggs-package",
+    "name": "Deadly Vorteggs Package",
+    "icon": "deadly-vorteggs-package.png",
+    "groups": [
+      [
+        {
+          "name": "3× Spring Dust",
+          "chance": 100,
+          "icons": [
+            "spring-dust.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "499× Colorful Essence",
+          "chance": 100,
+          "icons": [
+            "colorful-essence-a-event-ammunition-gay-magic-common.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "10× Community Coin",
+          "chance": 100,
+          "icons": [
+            "community-coin.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Deadly Vorteggs",
+          "chance": 3,
+          "icons": [
+            "deadly-vorteggs.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "anniversary-festival-chest",
+    "name": "Dracanian Anniversary Festival Chest",
+    "icon": "dracanian-anniversary-festival-chest.png",
+    "groups": [
+      [
+        {
+          "name": "1× Sepp Huber",
+          "chance": 0.5,
+          "icons": [
+            "sepp-huber.png"
+          ]
+        },
+        {
+          "name": "10× Amphora Key",
+          "chance": 25,
+          "icons": [
+            "amphora-key.png"
+          ]
+        },
+        {
+          "name": "50× Fragment of Infernal Passage",
+          "chance": 20,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        },
+        {
+          "name": "1× Dragon Blood Box",
+          "chance": 15,
+          "icons": [
+            "dragon-blood-box.png"
+          ]
+        },
+        {
+          "name": "4000× Andermant",
+          "chance": 4,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "10× Anniversary Arena Chip",
+          "chance": 9,
+          "icons": [
+            "anniversary-arena-chip.png"
+          ]
+        },
+        {
+          "name": "1× Golden Pinata Truncheon",
+          "chance": 2.5,
+          "icons": [
+            "golden-pi-ata-truncheon.png"
+          ]
+        },
+        {
+          "name": "20× Phestos'Piñata Truncheon",
+          "chance": 5,
+          "icons": [
+            "phestos-pi-ata-truncheon.png"
+          ]
+        },
+        {
+          "name": "5× Key of Prowess",
+          "chance": 9,
+          "icons": [
+            "key-of-prowess.png"
+          ]
+        },
+        {
+          "name": "1000× Crystal of Truth",
+          "chance": 10,
+          "icons": [
+            "crystal-of-truth.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "dragan-cursed-pearl-pack",
+    "name": "Dragan Cursed Pearl Pack",
+    "icon": "dragan-cursed-pearl-pack.png",
+    "groups": [
+      [
+        {
+          "name": "5× Empowered Cursed Pearl",
+          "chance": 100,
+          "icons": [
+            "empowered-cursed-pearl.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "5000× Spirit Essence",
+          "chance": 100,
+          "icons": [
+            "spirit-essence-of-the-dragonknight.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Fallen Heart",
+          "chance": 2,
+          "icons": [
+            "fallen-heart.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "dragon-blood-box",
+    "name": "Dragon Blood Box",
+    "icon": "dragon-blood-box.png",
+    "groups": [
+      [
+        {
+          "name": "Complete Dragon Stone",
+          "chance": 5
+        },
+        {
+          "name": "Dragon Blood Essence",
+          "chance": 30,
+          "icons": [
+            "dragon-blood-essence.png"
+          ]
+        },
+        {
+          "name": "Dried Dragon Blood",
+          "chance": 65,
+          "icons": [
+            "dried-dragon-blood.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "fool-eulen-package-box",
+    "name": "Eulenspiegel Package",
+    "icon": "eulenspiegel-package.png",
+    "groups": [
+      [
+        {
+          "name": "50× Fragment of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "100× Fragment of Infernal Passage",
+          "chance": 50,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "200× Fragment of Infernal Passage",
+          "chance": 25,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "500× Fragment of Infernal Passage",
+          "chance": 5,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "everlasting-qhite-rose",
+    "name": "Everlasting White Rose",
+    "icon": "everlasting-white-rose.png",
+    "groups": [
+      [
+        {
+          "name": "1× White Rose",
+          "chance": 25,
+          "icons": [
+            "white-rose.png"
+          ]
+        },
+        {
+          "name": "1000× Fragment of Infemal Passage",
+          "chance": 25,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        },
+        {
+          "name": "50000× Andermant",
+          "chance": 50,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "full-moon-surprise-chest",
+    "name": "Full Moon Surprise Chest",
+    "icon": "full-moon-surprise-chest.png",
+    "groups": [
+      [
+        {
+          "name": "999× Shining Silver Essences",
+          "chance": 100,
+          "icons": [
+            "shining-silver-essences.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "999× Gold",
+          "chance": 100,
+          "icons": [
+            "gold.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Realm path to Varholm",
+          "chance": 50,
+          "icons": [
+            "realm-path-to-varholm.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Blue Thunder Wolf",
+          "chance": 0.5,
+          "icons": [
+            "blue-thunder-wolf.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "50× Draken",
+          "chance": 20,
+          "icons": [
+            "draken.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "event-stellar-gold-package",
+    "name": "Fury of the Stellar Gold Package",
+    "icon": "fury-of-the-stellar-gold-package.png",
+    "groups": [
+      [
+        {
+          "name": "1× Realm Path to the Skyfall Arena",
+          "chance": 100,
+          "icons": [
+            "realm-path-to-the-skyfall-arena.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Cosmic Chest Key",
+          "chance": 100,
+          "icons": [
+            "cosmic-chest-key.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1999× Stellar Gold Essence",
+          "chance": 100,
+          "icons": [
+            "stellar-gold-essence.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Fury of the Stellar Gold",
+          "chance": 3,
+          "icons": [
+            "fury-of-the-stellar-gold.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ghost-festival-chest",
+    "name": "Ghost Festival Chest",
+    "icon": "ghost-festival-chest.png",
+    "groups": [
+      [
+        {
+          "name": "1× Wonder Mutt",
+          "chance": 0.5,
+          "icons": [
+            "wonder-mutt.png"
+          ]
+        },
+        {
+          "name": "1× Jack-O'-Lantern Circle",
+          "chance": 2,
+          "icons": [
+            "jack-o-lantern-circle.png"
+          ]
+        },
+        {
+          "name": "1× Ghostly Breath",
+          "chance": 2,
+          "icons": [
+            "ghostly-breath.png"
+          ]
+        },
+        {
+          "name": "1× Glitter Chocolate",
+          "chance": 2,
+          "icons": [
+            "glitter-chocolate.png"
+          ]
+        },
+        {
+          "name": "5× Multitool",
+          "chance": 35,
+          "icons": [
+            "multitool.png"
+          ]
+        },
+        {
+          "name": "5× Sophia's Remedy",
+          "chance": 30,
+          "icons": [
+            "sophias-remedy.png"
+          ]
+        },
+        {
+          "name": "5× Realm Path to the Creepy Castle (Ghost Festival)",
+          "chance": 28.5,
+          "icons": [
+            "realm-path-to-the-creepy-castle-ghost-festival.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ghost-festival-cooking-chest",
+    "name": "Ghost Festival Cooking Chest",
+    "icon": "ghost-festival-chest.png",
+    "groups": [
+      [
+        {
+          "name": "1× Sweet milk",
+          "chance": 12,
+          "icons": [
+            "sweet-milk.png"
+          ]
+        },
+        {
+          "name": "1× Beef Brisket",
+          "chance": 8,
+          "icons": [
+            "beef-brisket.png"
+          ]
+        },
+        {
+          "name": "1× Bluebery Juice",
+          "chance": 12,
+          "icons": [
+            "blueberry-juice.png"
+          ]
+        },
+        {
+          "name": "1× Apple Juice",
+          "chance": 12,
+          "icons": [
+            "apple-juice.png"
+          ]
+        },
+        {
+          "name": "1× Chocolate Milk",
+          "chance": 12,
+          "icons": [
+            "chocolate-milk.png"
+          ]
+        },
+        {
+          "name": "1× Pumpkin Jam",
+          "chance": 8,
+          "icons": [
+            "pumpkin-jam.png"
+          ]
+        },
+        {
+          "name": "1× Chocolate Pie",
+          "chance": 12,
+          "icons": [
+            "chocolate-pie.png"
+          ]
+        },
+        {
+          "name": "1× Blueberry Beef Pie",
+          "chance": 12,
+          "icons": [
+            "blueberry-beef-pie.png"
+          ]
+        },
+        {
+          "name": "1× Apple Pie",
+          "chance": 12,
+          "icons": [
+            "apple-pie.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ghsot-retro-chest",
+    "name": "Ghost Retro Chest",
+    "icon": "ghost-festival-chest.png",
+    "note": "Tooltip grouping is unclear. This simulation allows one listed bonus or no bonus.",
+    "groups": [
+      [
+        {
+          "name": "1× Frost's Cold Flame",
+          "chance": 0.5,
+          "icons": [
+            "cold-flame-array.png"
+          ]
+        },
+        {
+          "name": "20× Sophia's Remedy",
+          "chance": 15,
+          "icons": [
+            "sophias-remedy.png"
+          ]
+        },
+        {
+          "name": "20× Amphora Key",
+          "chance": 15,
+          "icons": [
+            "amphora-key.png"
+          ]
+        },
+        {
+          "name": "100× Fragment of Infernal Passage",
+          "chance": 20,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        },
+        {
+          "name": "100× Multitool",
+          "chance": 19.5,
+          "icons": [
+            "multitool.png"
+          ]
+        },
+        {
+          "name": "8× Realm Path to the Creepy Castle (Ghost Festival)",
+          "chance": 15,
+          "icons": [
+            "realm-path-to-the-creepy-castle-ghost-festival.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "item-event-hal-food-ghost-cake",
+    "name": "Ghostly Sugar Pie",
+    "icon": "ghostly-sugar-pie.png",
+    "groups": [
+      [
+        {
+          "name": "30× Fragment of Infernal Passage",
+          "chance": 30,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        },
+        {
+          "name": "1000× Fruit Candy",
+          "chance": 25,
+          "icons": [
+            "fruit-candy.png"
+          ]
+        },
+        {
+          "name": "1× Steam Core",
+          "chance": 25,
+          "icons": [
+            "steam-core.png"
+          ]
+        },
+        {
+          "name": "2000–30000× Andermant",
+          "chance": 13.2,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "1/2/3× Halloween Gift Voucher",
+          "chance": 5.5,
+          "icons": [
+            "ghost-festival-chest.png"
+          ]
+        },
+        {
+          "name": "Tiny Troublemaker (Pet)",
+          "chance": 1.3,
+          "icons": [
+            "tiny-troublemaker.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "item-event-hal-food-sparkling-chocolate",
+    "name": "Glitter Chocolate",
+    "icon": "glitter-chocolate.png",
+    "groups": [
+      [
+        {
+          "name": "30× Fragment of Infernal Passage",
+          "chance": 35,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        },
+        {
+          "name": "1000× Fruit Candy",
+          "chance": 20,
+          "icons": [
+            "fruit-candy.png"
+          ]
+        },
+        {
+          "name": "1× Steam Core",
+          "chance": 30,
+          "icons": [
+            "steam-core.png"
+          ]
+        },
+        {
+          "name": "1/2/3× Halloween Gift Voucher",
+          "chance": 4.5,
+          "icons": [
+            "ghost-festival-chest.png"
+          ]
+        },
+        {
+          "name": "Tiny Troublemaker (Pet)",
+          "chance": 10.5,
+          "icons": [
+            "tiny-troublemaker.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "item-lootbox-glitter-clover",
+    "name": "Glitter Clover",
+    "icon": "glitter-clover.png",
+    "groups": [
+      [
+        {
+          "name": "180000× Andermant",
+          "chance": 15,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "12-month Deluxe Membership",
+          "chance": 20,
+          "icons": [
+            "12-month-deluxe-membership.png"
+          ]
+        },
+        {
+          "name": "36-month Premium Membership",
+          "chance": 30,
+          "icons": [
+            "month-3-days-premium-membership.png"
+          ]
+        },
+        {
+          "name": "800× Gilded Clover",
+          "chance": 35,
+          "icons": [
+            "gilded-clover.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "golden-goose-egg",
+    "name": "Golden Goose Egg",
+    "icon": "golden-goose-egg.png",
+    "groups": [
+      [
+        {
+          "name": "Golden Goose· (Real)",
+          "chance": 1,
+          "icons": [
+            "golden-goose-real.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "immortal-relic-chest",
+    "name": "Immortal Relic Chest",
+    "icon": "charged-mark-of-bravery-package.png",
+    "groups": [
+      [
+        {
+          "name": "1× Ancestor's Molten Chest",
+          "chance": 25,
+          "icons": [
+            "ancestors-molten-chest.png"
+          ]
+        },
+        {
+          "name": "1× Season Pass Chest",
+          "chance": 25,
+          "icons": [
+            "season-pass-chest.png"
+          ]
+        },
+        {
+          "name": "1999× Oddcandy Ammo",
+          "chance": 25,
+          "icons": [
+            "oddcandy-ammo.png"
+          ]
+        },
+        {
+          "name": "1× Black Dragon Package",
+          "chance": 20,
+          "icons": [
+            "dracanian-anniversary-festival-chest.png"
+          ]
+        },
+        {
+          "name": "1× Challenge Pass Package",
+          "chance": 5,
+          "icons": [
+            "challenge-pass.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "sewers-surprise-pack-box",
+    "name": "Infested Sewers Surprise Pack",
+    "icon": "daily-infested-sewers-package.png",
+    "groups": [
+      [
+        {
+          "name": "5× Plagueborn Regalia Selection Package",
+          "chance": 10,
+          "icons": [
+            "plagueborn-regalia-selection-package.png"
+          ]
+        },
+        {
+          "name": "50× Miasma Gem",
+          "chance": 30,
+          "icons": [
+            "miasma-gem.png"
+          ]
+        },
+        {
+          "name": "100× Miasma Gem",
+          "chance": 30,
+          "icons": [
+            "miasma-gem.png"
+          ]
+        },
+        {
+          "name": "10× Waste Box Key",
+          "chance": 30,
+          "icons": [
+            "waste-box-key.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "event-dra-payment-package-02",
+    "name": "Judgment Day Package",
+    "icon": "judgment-day-package.png",
+    "note": "Tooltip grouping is unclear. This simulation allows one listed bonus or no bonus.",
+    "groups": [
+      [
+        {
+          "name": "1× Empowered Cursed Pearl",
+          "chance": 100,
+          "icons": [
+            "empowered-cursed-pearl.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "10× Community Coin",
+          "chance": 100,
+          "icons": [
+            "community-coin.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× The Soul of Headless Horseman Costume",
+          "chance": 1,
+          "icons": [
+            "the-soul-of-headless-horseman-costume.png"
+          ]
+        },
+        {
+          "name": "1× Pace of War",
+          "chance": 1,
+          "icons": [
+            "pace-of-war.png"
+          ]
+        },
+        {
+          "name": "1× Arcane Dragon Essence",
+          "chance": 50,
+          "icons": [
+            "arcane-dragon-essence.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "killer-egg-package",
+    "name": "Killer Egg Package",
+    "icon": "killer-egg-package.png",
+    "groups": [
+      [
+        {
+          "name": "5× Spring Dawn Dust",
+          "chance": 100,
+          "icons": [
+            "spring-dawn-dust.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "499× Colorful Essence",
+          "chance": 100,
+          "icons": [
+            "colorful-essence-a-event-ammunition-gay-magic-common.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "10× Community Coin",
+          "chance": 100,
+          "icons": [
+            "community-coin.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Killer Egg",
+          "chance": 3,
+          "icons": [
+            "killer-egg.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "event-kung-fu-lion-package",
+    "name": "Kung Fu Lion Package",
+    "icon": "kung-fu-lion-package.png",
+    "groups": [
+      [
+        {
+          "name": "1× Dragon Cracker",
+          "chance": 100,
+          "icons": [
+            "dragon-cracker.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "10× Kitchen Key",
+          "chance": 100,
+          "icons": [
+            "kitchen-key.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "999× Oddcandy Ammo",
+          "chance": 100,
+          "icons": [
+            "oddcandy-ammo.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Kung Fu Lion",
+          "chance": 3,
+          "icons": [
+            "kung-fu-lion.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "lava-daily-pack",
+    "name": "Lava Daily Surprise Pack",
+    "icon": "lava-daily-surprise-pack.png",
+    "note": "Tooltip grouping is unclear. This simulation allows one listed bonus or no bonus.",
+    "groups": [
+      [
+        {
+          "name": "10× Key of Defeat",
+          "chance": 100,
+          "icons": [
+            "key-of-defeat.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Lava Essence (Powerful)",
+          "chance": 5,
+          "icons": [
+            "lava-essence-powerful.png"
+          ]
+        },
+        {
+          "name": "50× Heart of Lava",
+          "chance": 10,
+          "icons": [
+            "heart-of-lava.png"
+          ]
+        },
+        {
+          "name": "1× Lava Essence (Regular)",
+          "chance": 20,
+          "icons": [
+            "lava-essence-regular.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "mutation-purification-package",
+    "name": "Mutation and Purification Package",
+    "icon": "mutation-and-purification-package.png",
+    "groups": [
+      [
+        {
+          "name": "1× Mutant Rat",
+          "chance": 5,
+          "icons": [
+            "mutant-rat.png"
+          ]
+        },
+        {
+          "name": "1× Heart of the Ocean",
+          "chance": 95,
+          "icons": [
+            "heart-of-the-ocean.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "5× Amphora Key",
+          "chance": 100,
+          "icons": [
+            "amphora-key.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Valve of the Castle's Sewer",
+          "chance": 100,
+          "icons": [
+            "valve-of-the-castles-sewer.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "e-hal-mysterious-box",
+    "name": "Mysterious Box",
+    "icon": "mysterious-box.png",
+    "groups": [
+      [
+        {
+          "name": "75/300/1500× Anxiety Shards (Legendary)",
+          "chance": 19.9,
+          "icons": [
+            "anxiety-shard.png"
+          ]
+        },
+        {
+          "name": "30/120/500× Altered Crescerite",
+          "chance": 19.9,
+          "icons": [
+            "altered-crescerite.png"
+          ]
+        },
+        {
+          "name": "150 000/600 000/2 400 000× Glyphs of Power",
+          "chance": 19.9,
+          "icons": [
+            "glyph-of-power.png"
+          ]
+        },
+        {
+          "name": "12 000/48 000/80 000× Ancient Wisdom",
+          "chance": 19.9,
+          "icons": [
+            "ancient-wisdom.png"
+          ]
+        },
+        {
+          "name": "15/60/1 000× Dragon Bones",
+          "chance": 19.9,
+          "icons": [
+            "dragon-bones.png"
+          ]
+        },
+        {
+          "name": "1× Onyx Tiger (Mount)",
+          "chance": 0.5,
+          "icons": [
+            "onyx-tiger.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "nefaraya-blessing-chest",
+    "name": "Nefaraya's Blessing Chest",
+    "icon": "nefarayas-blessing-chest.png",
+    "groups": [
+      [
+        {
+          "name": "50× Perforated Dragon Bone",
+          "chance": 25,
+          "icons": [
+            "perforated-dragon-bone.png"
+          ]
+        },
+        {
+          "name": "1× Five-Hole Bone Flute",
+          "chance": 25,
+          "icons": [
+            "five-hole-bone-flute.png"
+          ]
+        },
+        {
+          "name": "1× Three-Hole Bone Flute",
+          "chance": 25,
+          "icons": [
+            "three-hole-bone-flute.png"
+          ]
+        },
+        {
+          "name": "10× Perforated Dragon Bone",
+          "chance": 25,
+          "icons": [
+            "perforated-dragon-bone.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "499× Essence of Vigor (epic)",
+          "chance": 35,
+          "icons": [
+            "essence-of-vigor-epic.png"
+          ]
+        },
+        {
+          "name": "5× Kitchen Key",
+          "chance": 35,
+          "icons": [
+            "kitchen-key.png"
+          ]
+        },
+        {
+          "name": "1× Veil of Dreams",
+          "chance": 5,
+          "icons": [
+            "veil-of-dreams.png"
+          ]
+        },
+        {
+          "name": "3× Amphora Key",
+          "chance": 25,
+          "icons": [
+            "amphora-key.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "20× Realm Fragment",
+          "chance": 10,
+          "icons": [
+            "realm-fragment.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "30× Mighty Spirit Guard",
+          "chance": 10,
+          "icons": [
+            "mighty-spirit-guard.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "5× Dragon Bones",
+          "chance": 2,
+          "icons": [
+            "dragon-bones.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Colourful Firefly",
+          "chance": 2,
+          "icons": [
+            "colourful-firefly-pet.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "new-year-surprise-chest",
+    "name": "New Year's Surprise Chest",
+    "icon": "new-years-surprise-chest.png",
+    "groups": [
+      [
+        {
+          "name": "1× Koi Fish",
+          "chance": 2,
+          "icons": [
+            "koi-fish.png"
+          ]
+        },
+        {
+          "name": "2000× Lantern Coin",
+          "chance": 24,
+          "icons": [
+            "lantern-coin.png"
+          ]
+        },
+        {
+          "name": "1000× Lantern Coin",
+          "chance": 50,
+          "icons": [
+            "lantern-coin.png"
+          ]
+        },
+        {
+          "name": "500× Lantern Coin",
+          "chance": 24,
+          "icons": [
+            "lantern-coin.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "box-leaderboard-overall-group-1st-2026",
+    "name": "Reward Chest of the First Place (Group)(2026)",
+    "icon": "reward-chest-of-the-first-place-group-2026.png",
+    "groups": [
+      [
+        {
+          "name": "1× Essence of Fury",
+          "chance": 3,
+          "icons": [
+            "essence-of-fury.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Jewel of the Eternal Wrath",
+          "chance": 100,
+          "icons": [
+            "jewel-of-the-eternal-wrath-a-jewel-pve-event.png",
+            "jewel-of-the-eternal-wrath-b-jewel-pve-event-new-unique.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "2× Jewel Chests",
+          "chance": 100,
+          "icons": [
+            "jewel-chest.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "600× Fragments of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Renowned First Place (Emote)",
+          "chance": 100,
+          "icons": [
+            "renowned-first-place.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "2× Exquisite Imperial Gem Bag",
+          "chance": 100,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "80× Community Coins",
+          "chance": 100,
+          "icons": [
+            "community-coin.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Random costume, emote, pair of wings (mount) or pet",
+          "chance": 100
+        }
+      ],
+      [
+        {
+          "name": "1× Random Wisdom Group Effect Rune",
+          "chance": 100
+        }
+      ]
+    ]
+  },
+  {
+    "id": "box-leaderboard-single-gold-2026",
+    "name": "Reward Chest of the Gold League(2026)",
+    "icon": "reward-chest-of-the-gold-league-2026.png",
+    "groups": [
+      [
+        {
+          "name": "1× Jewel of the Eternal Wrath (lite)",
+          "chance": 2,
+          "icons": [
+            "jewel-of-the-eternal-wrath-lite.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "10000× Materi Fragments",
+          "chance": 100,
+          "icons": [
+            "materi-fragment.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "15× Magic Glasses of the Fragment Seeker",
+          "chance": 100,
+          "icons": [
+            "magic-glasses-of-the-fragment-seeker.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "500× Fragment of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "35× Altered Crescerite",
+          "chance": 100,
+          "icons": [
+            "altered-crescerite.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Random costume, emote, pair of wings (mount) or pet",
+          "chance": 100
+        }
+      ]
+    ]
+  },
+  {
+    "id": "box-leaderboard-overall-group-11to100-2026",
+    "name": "Reward Chest of the Places 11 to 100 (Group)(2026)",
+    "icon": "reward-chest-of-the-places-11-to-100-group-2026.png",
+    "groups": [
+      [
+        {
+          "name": "1× Jewel of the Eternal Wrath (lite)",
+          "chance": 15,
+          "icons": [
+            "jewel-of-the-eternal-wrath-lite.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Royal Gem Bag",
+          "chance": 100,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "3× Sacred Gem Bags",
+          "chance": 100,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "80× Fragments of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Random Group Wisdom rune",
+          "chance": 100
+        }
+      ]
+    ]
+  },
+  {
+    "id": "box-leaderboard-overall-11to100-2026",
+    "name": "Reward Chest of the Places 11 to 100(2026)",
+    "icon": "reward-chest-of-the-places-11-to-100-group-2026.png",
+    "groups": [
+      [
+        {
+          "name": "1× Jewel of the Eternal Wrath (lite)",
+          "chance": 20,
+          "icons": [
+            "jewel-of-the-eternal-wrath-lite.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "4× Sacred Gem Bag",
+          "chance": 100,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "2× Royal Gem Bag",
+          "chance": 100,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "85× Fragments of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "box-leaderboard-overall-group-4to10-2026",
+    "name": "Reward Chest of the Places 4 to 10 (Group)(2026)",
+    "icon": "reward-chest-of-the-places-11-to-100-group-2026.png",
+    "groups": [
+      [
+        {
+          "name": "1× Jewel of the Eternal Wrath",
+          "chance": 10,
+          "icons": [
+            "jewel-of-the-eternal-wrath-a-jewel-pve-event.png",
+            "jewel-of-the-eternal-wrath-b-jewel-pve-event-new-unique.png"
+          ]
+        },
+        {
+          "name": "1× Jewel of the Eternal Wrath (lite)",
+          "chance": 90,
+          "icons": [
+            "jewel-of-the-eternal-wrath-lite.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "3× Royal Gem Bags",
+          "chance": 100,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1500× Andermant",
+          "chance": 100,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "85× Fragments of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Secret Lairs' Offering",
+          "chance": 100,
+          "icons": [
+            "secret-lairs-offering.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Random costume, emote, pair of wings (mount) or pet",
+          "chance": 100
+        }
+      ],
+      [
+        {
+          "name": "1× Random Group Effect Rune",
+          "chance": 100
+        }
+      ]
+    ]
+  },
+  {
+    "id": "box-leaderboard-overall-4to10-2026",
+    "name": "Reward Chest of the Places 4 to 10(2026)",
+    "icon": "reward-chest-of-the-places-11-to-100-group-2026.png",
+    "groups": [
+      [
+        {
+          "name": "1× Jewel of the Eternal Wrath",
+          "chance": 10,
+          "icons": [
+            "jewel-of-the-eternal-wrath-a-jewel-pve-event.png",
+            "jewel-of-the-eternal-wrath-b-jewel-pve-event-new-unique.png"
+          ]
+        },
+        {
+          "name": "1× Jewel of the Eternal Wrath (lite)",
+          "chance": 90,
+          "icons": [
+            "jewel-of-the-eternal-wrath-lite.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "4× Royal Gem Bags",
+          "chance": 100,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "3000× Andermant",
+          "chance": 100,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "120× Fragments of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Random costume, emote, pair of wings (mount) or pet",
+          "chance": 100
+        }
+      ]
+    ]
+  },
+  {
+    "id": "box-leaderboard-overall-group-2nd-2026",
+    "name": "Reward Chest of the Second Place (Group)(2026)",
+    "icon": "reward-chest-of-the-second-place-group-2026.png",
+    "groups": [
+      [
+        {
+          "name": "1× Essence of Fury",
+          "chance": 3,
+          "icons": [
+            "essence-of-fury.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Jewel of the Eternal Wrath",
+          "chance": 30,
+          "icons": [
+            "jewel-of-the-eternal-wrath-a-jewel-pve-event.png",
+            "jewel-of-the-eternal-wrath-b-jewel-pve-event-new-unique.png"
+          ]
+        },
+        {
+          "name": "1× Jewel of the Eternal Wrath (lite)",
+          "chance": 70,
+          "icons": [
+            "jewel-of-the-eternal-wrath-lite.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Jewel Chest",
+          "chance": 100,
+          "icons": [
+            "jewel-chest.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Glorious Second Place (Emote)",
+          "chance": 100,
+          "icons": [
+            "glorious-second-place.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Imperial Gem Bag",
+          "chance": 100,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "450× Fragments of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "60× Community Coins",
+          "chance": 100,
+          "icons": [
+            "community-coin.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Random costume, emote, pair of wings (mount) or pet",
+          "chance": 100
+        }
+      ],
+      [
+        {
+          "name": "1× Random Wisdom Group Effect Rune",
+          "chance": 100
+        }
+      ]
+    ]
+  },
+  {
+    "id": "box-leaderboard-overall-2nd-2026",
+    "name": "Reward Chest of the Second Place(2026)",
+    "icon": "reward-chest-of-the-second-place-group-2026.png",
+    "groups": [
+      [
+        {
+          "name": "1× Essence of Fury",
+          "chance": 3,
+          "icons": [
+            "essence-of-fury.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Jewel of the Eternal Wrath",
+          "chance": 100,
+          "icons": [
+            "jewel-of-the-eternal-wrath-a-jewel-pve-event.png",
+            "jewel-of-the-eternal-wrath-b-jewel-pve-event-new-unique.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Jewel Chest",
+          "chance": 100,
+          "icons": [
+            "jewel-chest.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Glorious Second Place (Emote)",
+          "chance": 100,
+          "icons": [
+            "glorious-second-place.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "2× Imperial Gem Bag",
+          "chance": 100,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "450× Fragments of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "80× Community Coins",
+          "chance": 100,
+          "icons": [
+            "community-coin.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Random costume, emote, pair of wings (mount) or pet",
+          "chance": 100
+        }
+      ]
+    ]
+  },
+  {
+    "id": "box-leaderboard-overall-group-3rd-2026",
+    "name": "Reward Chest of the Third Place (Group)(2026)",
+    "icon": "reward-chest-of-the-third-place-group-2026.png",
+    "groups": [
+      [
+        {
+          "name": "1× Essence of Fury",
+          "chance": 3,
+          "icons": [
+            "essence-of-fury.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Jewel of the Eternal Wrath",
+          "chance": 20,
+          "icons": [
+            "jewel-of-the-eternal-wrath-a-jewel-pve-event.png",
+            "jewel-of-the-eternal-wrath-b-jewel-pve-event-new-unique.png"
+          ]
+        },
+        {
+          "name": "1× Jewel of the Eternal Wrath (lite)",
+          "chance": 80,
+          "icons": [
+            "jewel-of-the-eternal-wrath-lite.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Honorable Third Place (Emote)",
+          "chance": 100,
+          "icons": [
+            "honorable-third-place.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "5× Exquisite Trapezoid Gem Bags",
+          "chance": 100,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "300× Fragments of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "40× Community Coins",
+          "chance": 100,
+          "icons": [
+            "community-coin.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Random costume, emote, pair of wings (mount) or pet",
+          "chance": 100
+        }
+      ],
+      [
+        {
+          "name": "1× Random Wisdom Group Effect Rune",
+          "chance": 100
+        }
+      ]
+    ]
+  },
+  {
+    "id": "box-leaderboard-overall-3rd-2026",
+    "name": "Reward Chest of the Third Place(2026)",
+    "icon": "reward-chest-of-the-third-place-group-2026.png",
+    "groups": [
+      [
+        {
+          "name": "1× Essence of Fury",
+          "chance": 3,
+          "icons": [
+            "essence-of-fury.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Jewel of the Eternal Wrath",
+          "chance": 100,
+          "icons": [
+            "jewel-of-the-eternal-wrath-a-jewel-pve-event.png",
+            "jewel-of-the-eternal-wrath-b-jewel-pve-event-new-unique.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Honorable Third Place (Emote)",
+          "chance": 100,
+          "icons": [
+            "honorable-third-place.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "2× Exquisite Trapezoid Gem Bags",
+          "chance": 100,
+          "icons": [
+            "exquisite-imperial-gem-bag.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "300× Fragments of Infernal Passage",
+          "chance": 100,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "50× Community Coins",
+          "chance": 100,
+          "icons": [
+            "community-coin.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Random costume, emote, pair of wings (mount) or pet",
+          "chance": 100
+        }
+      ]
+    ]
+  },
+  {
+    "id": "rift-force-chest",
+    "name": "Rift Force Chest",
+    "icon": "rift-force-chest.png",
+    "groups": [
+      [
+        {
+          "name": "100× Rift Essence",
+          "chance": 100,
+          "icons": [
+            "rift-essence.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "10× Fractured Core",
+          "chance": 20,
+          "icons": [
+            "fractured-core.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "darkdwarf-lightningset-shoulders-chest",
+    "name": "Shoulders Fortune Chest",
+    "icon": "shoulders-fortune-chest.png",
+    "groups": [
+      [
+        {
+          "name": "1× Crackling Shoulderpads",
+          "chance": 0.5,
+          "icons": [
+            "crackling-shoulderpads.png"
+          ]
+        },
+        {
+          "name": "8000× Andermant",
+          "chance": 6.5,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "25× Levin's Crystal",
+          "chance": 9,
+          "icons": [
+            "levins-crystal.png"
+          ]
+        },
+        {
+          "name": "200× Pure Viscanium",
+          "chance": 9,
+          "icons": [
+            "pure-viscanium.png"
+          ]
+        },
+        {
+          "name": "200× Viscanium Drops",
+          "chance": 9,
+          "icons": [
+            "viscanium-drops.png"
+          ]
+        },
+        {
+          "name": "200× Viscanium Ore",
+          "chance": 10,
+          "icons": [
+            "viscanium-ore.png"
+          ]
+        },
+        {
+          "name": "15× Crystal Miner's Pickaxe",
+          "chance": 15,
+          "icons": [
+            "crystal-miners-pickaxe.png"
+          ]
+        },
+        {
+          "name": "20× Crystal Miner's Pickaxe",
+          "chance": 10,
+          "icons": [
+            "crystal-miners-pickaxe.png"
+          ]
+        },
+        {
+          "name": "30× Crystal Miner's Pickaxe",
+          "chance": 6,
+          "icons": [
+            "crystal-miners-pickaxe.png"
+          ]
+        },
+        {
+          "name": "10× Amphore Key",
+          "chance": 10,
+          "icons": [
+            "amphora-key.png"
+          ]
+        },
+        {
+          "name": "15× Amphore Key",
+          "chance": 5,
+          "icons": [
+            "amphora-key.png"
+          ]
+        },
+        {
+          "name": "20× Amphore Key",
+          "chance": 10,
+          "icons": [
+            "amphora-key.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "blessing-star-surprising-package",
+    "name": "Starry Eyes Package",
+    "icon": "starry-eyes-package.png",
+    "groups": [
+      [
+        {
+          "name": "1× Holy Star Shard",
+          "chance": 1,
+          "icons": [
+            "holy-star-shard.png"
+          ]
+        },
+        {
+          "name": "1× Veil of Dreams",
+          "chance": 10,
+          "icons": [
+            "veil-of-dreams.png"
+          ]
+        },
+        {
+          "name": "10× Polished Dragon Scale",
+          "chance": 19,
+          "icons": [
+            "polished-dragon-scale.png"
+          ]
+        },
+        {
+          "name": "5× Polished Dragon Scale",
+          "chance": 20,
+          "icons": [
+            "polished-dragon-scale.png"
+          ]
+        },
+        {
+          "name": "100× Draken",
+          "chance": 50,
+          "icons": [
+            "draken.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "summer-lucky-chest",
+    "name": "Summer Lucky Chest",
+    "icon": "summer-lucky-chest.png",
+    "groups": [
+      [
+        {
+          "name": "1× Sylvan Gladehorn",
+          "chance": 15,
+          "icons": [
+            "sylvan-gladehorn.png"
+          ]
+        },
+        {
+          "name": "2× Summer Solstice Flame Essence",
+          "chance": 25,
+          "icons": [
+            "summer-solstice-flame-essence.png"
+          ]
+        },
+        {
+          "name": "500× Verdant Essence Shard",
+          "chance": 20,
+          "icons": [
+            "verdant-essence-shard.png"
+          ]
+        },
+        {
+          "name": "50000× Andermant",
+          "chance": 40,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "summer-nightdream-chest",
+    "name": "Summer Night Dream Chest",
+    "icon": "summer-night-dream-chest.png",
+    "groups": [
+      [
+        {
+          "name": "100× Verdant Essence Shard",
+          "chance": 100,
+          "icons": [
+            "verdant-essence-shard.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "100× Fragments of Infernal Passage",
+          "chance": 20,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "90× Solar Coins",
+          "chance": 20,
+          "icons": [
+            "solar-coin.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "10× Ferry Tick",
+          "chance": 20,
+          "icons": [
+            "ferry-ticket.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Summer Solstice Token",
+          "chance": 15,
+          "icons": [
+            "summer-solstice-token.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "10× Amphora Key",
+          "chance": 20,
+          "icons": [
+            "amphora-key.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Sylvan Gladehorn",
+          "chance": 5,
+          "icons": [
+            "sylvan-gladehorn.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Summer Solstice Flame Essence",
+          "chance": 10,
+          "icons": [
+            "summer-solstice-flame-essence.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "dragan-jewel-pack",
+    "name": "Surprise Dragan Jewel Pack",
+    "icon": "surprise-dragan-jewel-pack.png",
+    "groups": [
+      [
+        {
+          "name": "1× Jewel of the Black Knight Order",
+          "chance": 25,
+          "icons": [
+            "jewel-of-the-black-knight-order.png"
+          ]
+        },
+        {
+          "name": "1× Dragon Egg Fossil",
+          "chance": 25,
+          "icons": [
+            "dragon-egg-fossil.png"
+          ]
+        },
+        {
+          "name": "60000× Andermant",
+          "chance": 50,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "dragan-material-pack",
+    "name": "Surprise Dragan Material Pack",
+    "icon": "new-years-surprise-chest.png",
+    "groups": [
+      [
+        {
+          "name": "2× Empowered Cursed Pearl",
+          "chance": 30,
+          "icons": [
+            "empowered-cursed-pearl.png"
+          ]
+        },
+        {
+          "name": "2× Eye of Aversion",
+          "chance": 30,
+          "icons": [
+            "eye-of-aversion.png"
+          ]
+        },
+        {
+          "name": "2× Eye of Fear",
+          "chance": 30,
+          "icons": [
+            "eye-of-fear.png"
+          ]
+        },
+        {
+          "name": "2× Eye of Collapse",
+          "chance": 5,
+          "icons": [
+            "eye-of-collapse.png"
+          ]
+        },
+        {
+          "name": "1× Fallen Heart",
+          "chance": 5,
+          "icons": [
+            "fallen-heart.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "surprise-dragan-package",
+    "name": "Surprise Dragan Package",
+    "icon": "surprise-dragan-package.png",
+    "groups": [
+      [
+        {
+          "name": "3000× Spirit Essence",
+          "chance": 10,
+          "icons": [
+            "spirit-essence-of-the-dragonknight.png"
+          ]
+        },
+        {
+          "name": "1× Empowered Cursed Pearl",
+          "chance": 30,
+          "icons": [
+            "empowered-cursed-pearl.png"
+          ]
+        },
+        {
+          "name": "2× Empowered Cursed Pearl",
+          "chance": 35,
+          "icons": [
+            "empowered-cursed-pearl.png"
+          ]
+        },
+        {
+          "name": "3× Empowered Cursed Pearl",
+          "chance": 20,
+          "icons": [
+            "empowered-cursed-pearl.png"
+          ]
+        },
+        {
+          "name": "1× Eye of Collapse",
+          "chance": 4,
+          "icons": [
+            "eye-of-collapse.png"
+          ]
+        },
+        {
+          "name": "1× Fallen Heart",
+          "chance": 1,
+          "icons": [
+            "fallen-heart.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "surprise-jewel-pack-glory",
+    "name": "Surprise Jewel Pack",
+    "icon": "surprise-dragan-jewel-pack.png",
+    "groups": [
+      [
+        {
+          "name": "1× Jewel of Glory",
+          "chance": 25,
+          "icons": [
+            "jewel-of-glory.png"
+          ]
+        },
+        {
+          "name": "15000× Blazing Essence of Vigor",
+          "chance": 25,
+          "icons": [
+            "blazing-essence-of-vigor.png"
+          ]
+        },
+        {
+          "name": "60000× Andermant",
+          "chance": 50,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "surprise-lottery-bag",
+    "name": "Surprise Lottery Bag",
+    "icon": "surprise-lottery-bag.png",
+    "groups": [
+      [
+        {
+          "name": "100000/10000/3000 Andermant",
+          "chance": 19.85,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "1 month/3 days Premium Membership",
+          "chance": 9.09,
+          "icons": [
+            "month-3-days-premium-membership.png"
+          ]
+        },
+        {
+          "name": "1× Jewel of Focus",
+          "chance": 1.89,
+          "icons": [
+            "jewel-of-focus.png"
+          ]
+        },
+        {
+          "name": "1× Winter Solstice Breeze",
+          "chance": 1.89,
+          "icons": [
+            "winter-solstice-breeze.png"
+          ]
+        },
+        {
+          "name": "1× Golden Heredur Doll",
+          "chance": 3.89,
+          "icons": [
+            "golden-heredur-doll.png"
+          ]
+        },
+        {
+          "name": "1× Cloak of the Faithful Adventurer",
+          "chance": 3.89,
+          "icons": [
+            "cloak-of-the-faithful-adventurer.png"
+          ]
+        },
+        {
+          "name": "50× Community Coins",
+          "chance": 5,
+          "icons": [
+            "community-coin.png"
+          ]
+        },
+        {
+          "name": "3× Marks of Mortis",
+          "chance": 5,
+          "icons": [
+            "mark-of-mortis.png"
+          ]
+        },
+        {
+          "name": "1× Jewel Chest",
+          "chance": 5,
+          "icons": [
+            "jewel-chest.png"
+          ]
+        },
+        {
+          "name": "1× Steam Cores",
+          "chance": 8,
+          "icons": [
+            "steam-core.png"
+          ]
+        },
+        {
+          "name": "1200× Elemental Essence of Vigor (Legendary)",
+          "chance": 18,
+          "icons": [
+            "elemental-essence-of-vigor-legendary-a-essence-ammunition-fire-05.png",
+            "elemental-essence-of-vigor-legendary-b-essence-ammunition-ice-05.png",
+            "elemental-essence-of-vigor-legendary-c-essence-ammunition-lightning-05.png",
+            "elemental-essence-of-vigor-legendary-d-essence-ammunition-poison-05.png"
+          ]
+        },
+        {
+          "name": "50× Fragments of Infernal Passage",
+          "chance": 18.5,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "surprise-lottery-chest",
+    "name": "Surprise Lottery Box",
+    "icon": "surprise-lottery-box.png",
+    "groups": [
+      [
+        {
+          "name": "75× Lockpicks",
+          "chance": 10.8,
+          "icons": [
+            "lockpick.png"
+          ]
+        },
+        {
+          "name": "400/500/600× Drakens",
+          "chance": 24,
+          "icons": [
+            "draken.png"
+          ]
+        },
+        {
+          "name": "40× Fragments of Infernal Passage",
+          "chance": 15,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        },
+        {
+          "name": "2 000× Rune Dust",
+          "chance": 6,
+          "icons": [
+            "rune-dust.png"
+          ]
+        },
+        {
+          "name": "5 000× Andermant",
+          "chance": 6,
+          "icons": [
+            "andermant.png"
+          ]
+        },
+        {
+          "name": "5 000× Materi Fragments",
+          "chance": 6,
+          "icons": [
+            "materi-fragment.png"
+          ]
+        },
+        {
+          "name": "3 000× Essence of Vigor-Legendary",
+          "chance": 5,
+          "icons": [
+            "essence-of-vigor-epic.png"
+          ]
+        },
+        {
+          "name": "6 000× Elemental Essence of Vigor-Legendary",
+          "chance": 5,
+          "icons": [
+            "elemental-essence-of-vigor-legendary-a-essence-ammunition-fire-05.png",
+            "elemental-essence-of-vigor-legendary-b-essence-ammunition-ice-05.png",
+            "elemental-essence-of-vigor-legendary-c-essence-ammunition-lightning-05.png",
+            "elemental-essence-of-vigor-legendary-d-essence-ammunition-poison-05.png"
+          ]
+        },
+        {
+          "name": "3× Secret Lairs' Offerings",
+          "chance": 5.8,
+          "icons": [
+            "secret-lairs-offering.png"
+          ]
+        },
+        {
+          "name": "20× Broken Multitools",
+          "chance": 3.2,
+          "icons": [
+            "broken-multitool.png"
+          ]
+        },
+        {
+          "name": "8× Altered Crescerite",
+          "chance": 2.4,
+          "icons": [
+            "altered-crescerite.png"
+          ]
+        },
+        {
+          "name": "5/10/15× Steam Cores",
+          "chance": 6,
+          "icons": [
+            "steam-core.png"
+          ]
+        },
+        {
+          "name": "5/10× Marks of Mortis",
+          "chance": 2.8,
+          "icons": [
+            "mark-of-mortis.png"
+          ]
+        },
+        {
+          "name": "100× Community Coins",
+          "chance": 0.9,
+          "icons": [
+            "community-coin.png"
+          ]
+        },
+        {
+          "name": "1× Jewel of Focus",
+          "chance": 0.2,
+          "icons": [
+            "jewel-of-focus.png"
+          ]
+        },
+        {
+          "name": "1× Jewel of the Ingredient Hunter",
+          "chance": 0.2,
+          "icons": [
+            "jewel-of-the-ingredient-hunter.png"
+          ]
+        },
+        {
+          "name": "1× Jewel of Gem Fortune",
+          "chance": 0.2,
+          "icons": [
+            "jewel-of-gem-fortune.png"
+          ]
+        },
+        {
+          "name": "Unleashed Sargon Doll-Pet",
+          "chance": 0.1,
+          "icons": [
+            "unleashed-sargon-doll.png"
+          ]
+        },
+        {
+          "name": "Treasure Collector-Pet",
+          "chance": 0.1,
+          "icons": [
+            "treasure-collector.png"
+          ]
+        },
+        {
+          "name": "Gilded Lucky Cat-Pet",
+          "chance": 0.1,
+          "icons": [
+            "gilded-lucky-cat-pet.png"
+          ]
+        },
+        {
+          "name": "Cloak of the Faithful Adventurer -Costume",
+          "chance": 0.2,
+          "icons": [
+            "cloak-of-the-faithful-adventurer.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "surprise-spring-pack-box",
+    "name": "Surprise Spring Pack",
+    "icon": "daily-surprise-spring-package.png",
+    "groups": [
+      [
+        {
+          "name": "1× Holy Core Selection Package",
+          "chance": 5,
+          "icons": [
+            "holy-core-selection-package.png"
+          ]
+        },
+        {
+          "name": "10× Heart of Sanctity",
+          "chance": 30,
+          "icons": [
+            "heart-of-sanctity.png"
+          ]
+        },
+        {
+          "name": "20× Heart of Sanctity",
+          "chance": 15,
+          "icons": [
+            "heart-of-sanctity.png"
+          ]
+        },
+        {
+          "name": "10× Spring Dust",
+          "chance": 20,
+          "icons": [
+            "spring-dust.png"
+          ]
+        },
+        {
+          "name": "10000× Andermant",
+          "chance": 30,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "invincible-hero-bag",
+    "name": "The invincible hero Bag",
+    "icon": "the-invincible-hero-bag.png",
+    "groups": [
+      [
+        {
+          "name": "1× Evil Eye",
+          "chance": 0.5,
+          "icons": [
+            "evil-eye.png"
+          ]
+        },
+        {
+          "name": "1× Terror Gaze",
+          "chance": 3,
+          "icons": [
+            "terror-gaze.png"
+          ]
+        },
+        {
+          "name": "1× Tyke Clops",
+          "chance": 1.5,
+          "icons": [
+            "tyke-clops.png"
+          ]
+        },
+        {
+          "name": "100× Perforated Dragon Tooth",
+          "chance": 30,
+          "icons": [
+            "perforated-dragon-tooth.png"
+          ]
+        },
+        {
+          "name": "1× Ancestor's Treasure Map",
+          "chance": 10,
+          "icons": [
+            "ancestors-treasure-map.png"
+          ]
+        },
+        {
+          "name": "1× Insignia of Honor Rush (1h)",
+          "chance": 15,
+          "icons": [
+            "insignia-of-honor-rush.png"
+          ]
+        },
+        {
+          "name": "5× Key of Defeat",
+          "chance": 20,
+          "icons": [
+            "key-of-defeat.png"
+          ]
+        },
+        {
+          "name": "150× Draken",
+          "chance": 20,
+          "icons": [
+            "draken.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "event-dra-payment-package-01",
+    "name": "The Last Guardian Package",
+    "icon": "the-last-guardian-package.png",
+    "groups": [
+      [
+        {
+          "name": "1× Empowered Cursed Pearl",
+          "chance": 100,
+          "icons": [
+            "empowered-cursed-pearl.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1000× Spirit Essence of the Dragonknight",
+          "chance": 100,
+          "icons": [
+            "spirit-essence-of-the-dragonknight.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Guardian of Ravencaw",
+          "chance": 3,
+          "icons": [
+            "guardian-of-ravencaw-pet.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "the-return-of-crystal-package",
+    "name": "The Return of Crystal Package",
+    "icon": "the-return-of-crystal-package.png",
+    "note": "Tooltip grouping is unclear. This simulation allows one listed bonus or no bonus.",
+    "groups": [
+      [
+        {
+          "name": "3× Anniversary Arena Chip",
+          "chance": 100,
+          "icons": [
+            "anniversary-arena-chip.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Wing of Crystal",
+          "chance": 1
+        },
+        {
+          "name": "1× Anniversary Arena Chip (Crystal of Forever)",
+          "chance": 50,
+          "icons": [
+            "anniversary-arena-chip.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "valentines-day-package",
+    "name": "Valentine's Day Package",
+    "icon": "valentines-day-package.png",
+    "groups": [
+      [
+        {
+          "name": "1000× Andermant",
+          "chance": 100,
+          "icons": [
+            "andermant.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "2× Chocolate",
+          "chance": 100,
+          "icons": [
+            "chocolate.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "999× Essence of Vigor",
+          "chance": 100,
+          "icons": [
+            "essence-of-vigor-a-vc-ammunition-04-bw.png",
+            "essence-of-vigor-b-vc-ammunition-04.png",
+            "essence-of-vigor-c-rc-ammunition-magic.png",
+            "essence-of-vigor-d-rc-ammunition-rare.png",
+            "essence-of-vigor-epic.png"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "1× Eternal love",
+          "chance": 2,
+          "icons": [
+            "eternal-love.png"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "id": "winter-lucky-bag",
+    "name": "Winter Lucky Bag",
+    "icon": "winter-lucky-bag.png",
+    "groups": [
+      [
+        {
+          "name": "1× Gift-A-Palooza",
+          "chance": 0.1,
+          "icons": [
+            "gift-a-palooza.png"
+          ]
+        },
+        {
+          "name": "20× Midwinter Shard I/III",
+          "chance": 10,
+          "icons": [
+            "midwinter-shard-i-iii.png"
+          ]
+        },
+        {
+          "name": "20× Midwinter Shard II/III",
+          "chance": 10,
+          "icons": [
+            "midwinter-shard-ii-iii.png"
+          ]
+        },
+        {
+          "name": "20× Midwinter Shard III/III",
+          "chance": 10,
+          "icons": [
+            "midwinter-shard-iii-iii.png"
+          ]
+        },
+        {
+          "name": "8× Key of Prowess",
+          "chance": 15,
+          "icons": [
+            "key-of-prowess.png"
+          ]
+        },
+        {
+          "name": "100× Fragment of Infernal Passage",
+          "chance": 25,
+          "icons": [
+            "fragment-of-infernal-passage.png"
+          ]
+        },
+        {
+          "name": "20× Amphora Key",
+          "chance": 15,
+          "icons": [
+            "amphora-key.png"
+          ]
+        },
+        {
+          "name": "300× Sugar Beet",
+          "chance": 14.9,
+          "icons": [
+            "sugar-beet.png"
+          ]
+        }
+      ]
+    ]
+  }
+]

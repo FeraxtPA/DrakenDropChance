@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drakensang Droprate Simulator</title>
+  </head>
+  <body>
+    <details class="cursor-settings" id="cursor-settings">
+      <summary aria-label="Cursor settings" title="Cursor settings"><span aria-hidden="true">⚙︎</span></summary>
+      <fieldset class="cursor-options">
+        <legend>Cursor</legend>
+        <label class="cursor-toggle">
+          <input id="cursor-enabled" type="checkbox" checked />
+          <span>Use game cursor</span>
+        </label>
+        <label class="cursor-option">
+          <input id="cursor-default" type="radio" name="cursor" value="default" checked />
+          <span class="cursor-swatch cursor-swatch-default" aria-hidden="true"></span>
+          <span>Hand</span>
+        </label>
+        <label class="cursor-option">
+          <input id="cursor-arrow" type="radio" name="cursor" value="arrow" />
+          <span class="cursor-swatch cursor-swatch-arrow" aria-hidden="true"></span>
+          <span>Arrow</span>
+        </label>
+        <div class="cursor-color">
+          <span>Color</span>
+          <div class="choice-dropdown">
+            <button type="button" class="choice-toggle" id="cursor-color" aria-label="Color"
+              aria-controls="cursor-color-options" aria-expanded="false">Original</button>
+            <div class="choice-options" id="cursor-color-options" role="group" aria-label="Cursor colors" hidden></div>
+          </div>
+        </div>
+      </fieldset>
+    </details>
+
+    <main class="page-shell">
+      <header class="page-header">
+        <p class="game-name">Drakensang Online</p>
+        <h1>Loot Simulator</h1>
+      </header>
+
+      <section class="chest-catalog" aria-labelledby="catalog-heading">
+        <div class="catalog-header">
+          <h2 id="catalog-heading">Chests</h2>
+          <input class="catalog-search" id="chest-search" type="search"
+            aria-label="Search chests by name" placeholder="Search chests…" />
+        </div>
+        <div class="catalog-layout">
+          <div class="catalog-results">
+            <ul class="catalog-grid" id="chest-grid" role="list"></ul>
+            <p class="catalog-empty" id="chest-search-empty" hidden>No matching chests</p>
+            <div class="catalog-pagination">
+              <button class="catalog-page-button" id="chest-page-previous" type="button"
+                aria-controls="chest-grid" aria-label="Previous chest page">‹</button>
+              <span class="catalog-page-status" id="chest-page-status" role="status"></span>
+              <button class="catalog-page-button" id="chest-page-next" type="button"
+                aria-controls="chest-grid" aria-label="Next chest page">›</button>
+            </div>
+          </div>
+          <aside class="catalog-preview" aria-labelledby="chest-preview-name">
+            <p class="catalog-preview-label">Contents</p>
+            <h3 id="chest-preview-name"></h3>
+            <ul class="catalog-preview-loot" id="chest-preview-loot" role="list"
+              tabindex="0" aria-label="Possible rewards and chances per opening"></ul>
+            <p class="catalog-preview-note" id="chest-preview-note" hidden></p>
+          </aside>
+        </div>
+      </section>
+
+      <div class="loot-board">
+        <section class="chest-panel" aria-labelledby="chest-name">
+          <div class="chest-icon" id="chest-icon" aria-hidden="true"></div>
+          <div>
+            <h2 id="chest-name"></h2>
+            <p class="chest-detail" id="chest-detail">One reward per opening</p>
+          </div>
+          <form class="opening-form" id="opening-form">
+            <div class="opening-controls">
+              <button class="open-button" id="open-chest" type="submit" aria-describedby="chest-name">
+                Open bag
+              </button>
+              <div class="choice-dropdown opening-quantity">
+                <button type="button" class="choice-toggle" id="opening-quantity" aria-label="Bags per opening"
+                  aria-controls="opening-quantity-options" aria-expanded="false">×1</button>
+                <div class="choice-options" id="opening-quantity-options" role="group" aria-label="Bags per opening" hidden></div>
+              </div>
+            </div>
+            <div class="custom-quantity" id="custom-quantity" hidden>
+              <label for="custom-opening-count">Number of bags</label>
+              <fieldset class="number-control" id="custom-opening-control" disabled>
+                <input id="custom-opening-count" type="number" min="1" step="1" inputmode="numeric" required />
+                <div class="number-steps">
+                  <button type="button" data-number-step="up" aria-controls="custom-opening-count" aria-label="Increase number of bags">▴</button>
+                  <button type="button" data-number-step="down" aria-controls="custom-opening-count" aria-label="Decrease number of bags">▾</button>
+                </div>
+              </fieldset>
+            </div>
+          </form>
+        </section>
+
+        <section class="rewards-panel" aria-labelledby="reward-heading">
+          <div class="rewards-header">
+            <h2 id="reward-heading">Latest opening</h2>
+            <p class="opening-count"><span id="opened-count">0</span> opened</p>
+          </div>
+          <div aria-live="polite">
+            <div class="reward-display" id="latest-rewards-placeholder">
+              <div class="reward-icon" aria-hidden="true"></div>
+              <p class="reward-name" id="latest-rewards-message">No reward yet</p>
+            </div>
+            <ul class="latest-rewards" id="latest-rewards" role="list" hidden></ul>
+          </div>
+        </section>
+      </div>
+
+      <section class="reward-summary" aria-labelledby="summary-heading">
+        <div class="summary-header">
+          <h2 id="summary-heading">Drop summary</h2>
+          <button class="sort-button" id="sort-rewards" type="button" aria-controls="reward-list">
+            Most to least
+          </button>
+        </div>
+        <p class="summary-empty" id="summary-empty">No openings yet</p>
+        <ul class="reward-list" id="reward-list" role="list" hidden></ul>
+      </section>
+
+      <section class="probability-calculator" aria-labelledby="probability-heading">
+        <div class="probability-header">
+          <h2 id="probability-heading">Probability calculator</h2>
+          <fieldset class="probability-modes" id="probability-modes" aria-label="Calculation mode">
+            <label>
+              <input type="radio" name="probability-mode" value="probability" checked />
+              <span>Drop probability</span>
+            </label>
+            <label>
+              <input type="radio" name="probability-mode" value="openings" id="probability-mode-openings" />
+              <span>Required openings</span>
+            </label>
+          </fieldset>
+        </div>
+        <div class="probability-inputs">
+          <div class="probability-field probability-reward-field">
+            <span id="probability-reward-label">Reward</span>
+            <button class="probability-reward-toggle" id="probability-reward" type="button"
+              aria-labelledby="probability-reward-label probability-reward-name"
+              aria-controls="probability-reward-grid" aria-expanded="false">
+              <span class="catalog-card-icon" id="probability-reward-icon" aria-hidden="true"></span>
+              <span id="probability-reward-name"></span>
+            </button>
+          </div>
+          <div class="probability-field" data-probability-count>
+            <label for="probability-openings">Openings</label>
+            <div class="number-control">
+              <input id="probability-openings" type="number" min="0" step="1" inputmode="numeric" value="100" />
+              <div class="number-steps">
+                <button type="button" data-number-step="up" aria-controls="probability-openings" aria-label="Increase openings">▴</button>
+                <button type="button" data-number-step="down" aria-controls="probability-openings" aria-label="Decrease openings">▾</button>
+              </div>
+            </div>
+          </div>
+          <div class="probability-field" data-probability-count>
+            <label for="probability-drops">Exact drops</label>
+            <div class="number-control">
+              <input id="probability-drops" type="number" min="0" step="1" inputmode="numeric" value="1" />
+              <div class="number-steps">
+                <button type="button" data-number-step="up" aria-controls="probability-drops" aria-label="Increase exact drops">▴</button>
+                <button type="button" data-number-step="down" aria-controls="probability-drops" aria-label="Decrease exact drops">▾</button>
+              </div>
+            </div>
+          </div>
+          <div class="probability-field probability-target-field" id="probability-target-field" hidden>
+            <label for="probability-target">Target chance for at least one drop (%)</label>
+            <div class="number-control">
+              <input id="probability-target" type="number" min="0" max="100" step="any" inputmode="decimal" value="90" />
+            </div>
+          </div>
+          <ul class="catalog-grid probability-reward-grid" id="probability-reward-grid"
+            aria-labelledby="probability-reward-label" role="list" hidden></ul>
+        </div>
+        <p id="probability-error" class="probability-error" role="status" hidden>
+          Enter whole numbers from 0 to 9,007,199,254,740,991.
+        </p>
+        <div id="probability-results">
+          <dl class="probability-metrics">
+            <div class="probability-exact">
+              <dt id="probability-exact-label">Exactly 1 drop</dt>
+              <dd><output id="probability-exact" aria-labelledby="probability-exact-label" for="probability-reward probability-openings probability-drops"></output></dd>
+            </div>
+            <div>
+              <dt>At least 1 drop</dt>
+              <dd id="probability-at-least-one"></dd>
+            </div>
+            <div>
+              <dt>Chance per opening</dt>
+              <dd id="probability-per-opening"></dd>
+            </div>
+            <div>
+              <dt>Expected drops</dt>
+              <dd id="probability-expected"></dd>
+            </div>
+          </dl>
+          <div class="distribution-heading">
+            <h3 id="drop-distribution">Drop distribution</h3>
+            <p id="distribution-range"></p>
+          </div>
+          <table class="probability-distribution" aria-labelledby="drop-distribution" aria-describedby="distribution-range">
+            <thead>
+              <tr><th scope="col">Exact drops</th><th scope="col">Probability</th></tr>
+            </thead>
+            <tbody id="distribution-points"></tbody>
+          </table>
+        </div>
+        <div id="probability-required-results" hidden>
+          <dl class="probability-metrics probability-required-metrics">
+            <div class="probability-exact">
+              <dt id="probability-required-label">Minimum openings</dt>
+              <dd><output id="probability-required" aria-labelledby="probability-required-label" for="probability-reward probability-target"></output></dd>
+            </div>
+            <div>
+              <dt>Chance at that count</dt>
+              <dd id="probability-achieved"></dd>
+            </div>
+            <div>
+              <dt>Chance per opening</dt>
+              <dd id="probability-required-per-opening"></dd>
+            </div>
+          </dl>
+          <p class="probability-required-note" id="probability-required-note" role="status" hidden></p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <p><strong>DrakenDropChance</strong><br />Independent fan project</p>
+        <p>Game icons and cursors from <a href="https://www.bigpoint.net/drakensang">Drakensang Online</a><br />
+          © Bigpoint and respective rights holders</p>
+        <p>© 2026 <a href="https://github.com/FeraxtPA">ferax_tPA</a></p>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
